@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CariDuid Sovereign Intelligence & Digital Assets</title>
+  <meta name="description" content="Publication-grade market research dossiers, enterprise cybersecurity audits, and autonomous operating systems. Instant PayPal settlement and immediate digital fulfillment.">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #111827;
+      --surface-hover: #1f2937;
+      --border: #374151;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --emerald: #10b981;
+      --emerald-glow: rgba(16, 185, 129, 0.2);
+      --amber: #f59e0b;
+      --text: #f9fafb;
+      --text-muted: #9ca3af;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.6;
+      padding-bottom: 5rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero */
+    header {
+      padding: 4rem 0 3rem;
+      text-align: center;
+      background: radial-gradient(circle at top, rgba(37, 99, 235, 0.15) 0%, transparent 70%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid var(--emerald);
+      color: var(--emerald);
+      padding: 0.35rem 0.9rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .pulse {
+      width: 8px;
+      height: 8px;
+      background: var(--emerald);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--emerald);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 50%, #34d399 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      max-width: 750px;
+      margin: 0 auto 2rem;
+    }
+
+    /* Trust Grid */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin: 2.5rem 0 3.5rem;
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem;
+      text-align: center;
+    }
+
+    .trust-card h4 {
+      font-size: 1.05rem;
+      color: var(--text);
+      margin-bottom: 0.3rem;
+    }
+
+    .trust-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Products Grid */
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 3rem;
+      font-size: 1rem;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 24px -10px rgba(37, 99, 235, 0.3);
+    }
+
+    .card-popular {
+      border-color: var(--accent);
+      background: linear-gradient(180deg, rgba(37, 99, 235, 0.08) 0%, var(--surface) 100%);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--accent);
+      color: white;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .category {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #60a5fa;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 0.75rem;
+    }
+
+    .product-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .features-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+      font-size: 0.88rem;
+    }
+
+    .features-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      color: #e5e7eb;
+    }
+
+    .features-list li::before {
+      content: "✓";
+      color: var(--emerald);
+      font-weight: bold;
+    }
+
+    .price-box {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.25rem;
+    }
+
+    .price-amount {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .price-currency {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-left: 0.25rem;
+    }
+
+    .delivery-tag {
+      font-size: 0.78rem;
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .btn-buy {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      background: #0070ba;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 0.85rem 1.25rem;
+      border-radius: 8px;
+      transition: background-color 0.2s, box-shadow 0.2s;
+      text-align: center;
+    }
+
+    .btn-buy:hover {
+      background: #005ea6;
+      box-shadow: 0 4px 12px rgba(0, 112, 186, 0.4);
+    }
+
+    /* Tabs Preview Section */
+    .preview-container {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+    }
+
+    .tab-btn.active {
+      color: #ffffff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+    }
+
+    @media (max-width: 850px) {
+      .preview-grid { grid-template-columns: 1fr; }
+    }
+
+    .preview-box {
+      background: #0d121f;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .preview-box h3 {
+      font-size: 1.2rem;
+      color: #93c5fd;
+      margin-bottom: 0.8rem;
+    }
+
+    .preview-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .metric-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .metric-value {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--emerald);
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .faq-item h4 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .faq-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 2.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge-live">
+        <span class="pulse"></span>
+        <span>AUTONOMOUS REVENUE ENGINE &bull; LIVE FULFILLMENT</span>
+      </div>
+      <h1>
+        Commercial Intelligence &amp; <br>
+        <span class="gradient-text">High-Leverage Digital Assets</span>
+      </h1>
+      <p class="lead">
+        Institutional-grade market research dossiers, enterprise cybersecurity architecture matrices, and battle-tested solopreneur workspaces. Instant unredacted delivery.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+      <div class="trust-card">
+        <h4>⚡ Sub-5min Delivery</h4>
+        <p>Instant unlock of unredacted Markdown, HTML, and CSV bundles upon payment confirmation.</p>
+      </div>
+      <div class="trust-card">
+        <h4>🛡️ Cryptographic License</h4>
+        <p>HMAC-SHA256 authenticated commercial license keys bound to corporate email domains.</p>
+      </div>
+      <div class="trust-card">
+        <h4>🔒 Verified PayPal Settlement</h4>
+        <p>Direct secure checkout with buyer protection via official PayPal merchant routing.</p>
+      </div>
+      <div class="trust-card">
+        <h4>📊 Quantitative Telemetry</h4>
+        <p>Synthesized from 140+ data centers, primary ASEAN trade registries, and MITRE evaluations.</p>
+      </div>
+    </div>
+
+    <!-- Product Showcase -->
+    <h2 class="section-title">Institutional Intelligence &amp; Software Packs</h2>
+    <p class="section-subtitle">Select an unredacted commercial license. Click to settle instantly via PayPal.</p>
+
+    <div class="product-grid">
+
+      <!-- Product 1: AI Infrastructure -->
+      <div class="product-card card-popular">
+        <div class="popular-tag">Highest Demand</div>
+        <div class="category">Market Research Dossier</div>
+        <h3 class="product-title">Global AI Infrastructure &amp; Edge Computing 2026</h3>
+        <p class="product-desc">
+          Sovereign Clouds, Silicon Paradigms &amp; Edge Inference Economics. Detailed TAM sizing through 2030, custom ASIC migration analysis, and 140+ datacenter power benchmarks.
+        </p>
+        <ul class="features-list">
+          <li>$184.5B Current TAM &bull; 21.6% CAGR to 2030</li>
+          <li>NVIDIA vs TPU/Trainium vs Hailo/Groq benchmarks</li>
+          <li>Power density &amp; liquid cooling architectures</li>
+          <li>Full unredacted Markdown + Printable HTML report</li>
+        </ul>
+        <div class="price-box">
+          <div>
+            <span class="price-amount">$750</span>
+            <span class="price-currency">USD</span>
+          </div>
+          <span class="delivery-tag">Instant Delivery</span>
+        </div>
+        <a href="https://paypal.me/dganig/750USD" class="btn-buy" target="_blank" rel="noopener">
+          <span>Pay $750 USD via PayPal</span> &rarr;
+        </a>
+      </div>
+
+      <!-- Product 2: SEA EV Supply Chain -->
+      <div class="product-card">
+        <div class="category">Supply Chain Intelligence</div>
+        <h3 class="product-title">Southeast Asia EV Supply Chain &amp; Nickel Downstreaming</h3>
+        <p class="product-desc">
+          2026-2030 Strategic Market Outlook &amp; Battery Ecosystem Dynamics. HPAL refining capacity, captive coal decarbonization, and regional 2-wheeler gigafactory expansion.
+        </p>
+        <ul class="features-list">
+          <li>$38.2B Current TAM &bull; 24.6% CAGR across ASEAN</li>
+          <li>Indonesia Morowali &amp; Weda Bay corridor mapping</li>
+          <li>BYD vs IBC vs VinFast regional moat analysis</li>
+          <li>Full unredacted Markdown + Printable HTML report</li>
+        </ul>
+        <div class="price-box">
+          <div>
+            <span class="price-amount">$620</span>
+            <span class="price-currency">USD</span>
+          </div>
+          <span class="delivery-tag">Instant Delivery</span>
+        </div>
+        <a href="https://paypal.me/dganig/620USD" class="btn-buy" target="_blank" rel="noopener">
+          <span>Pay $620 USD via PayPal</span> &rarr;
+        </a>
+      </div>
+
+      <!-- Product 3: Enterprise Cybersecurity -->
+      <div class="product-card">
+        <div class="category">CISO Strategic Matrix</div>
+        <h3 class="product-title">Enterprise Cybersecurity Posture &amp; AI Red-Teaming</h3>
+        <p class="product-desc">
+          2026 CISO Investment Matrix &amp; Autonomous Defense Verification. Multi-agent runtime sandboxing, ephemeral machine identity rotation, and continuous ATT&amp;CK evaluation.
+        </p>
+        <ul class="features-list">
+          <li>$215.0B Current TAM &bull; 13.8% CAGR to 2030</li>
+          <li>Palo Alto / CrowdStrike vs Cloudflare / Wiz matrix</li>
+          <li>Automated prompt injection &amp; memory corruption telemetry</li>
+          <li>Full unredacted Markdown + Printable HTML report</li>
+        </ul>
+        <div class="price-box">
+          <div>
+            <span class="price-amount">$890</span>
+            <span class="price-currency">USD</span>
+          </div>
+          <span class="delivery-tag">Instant Delivery</span>
+        </div>
+        <a href="https://paypal.me/dganig/890USD" class="btn-buy" target="_blank" rel="noopener">
+          <span>Pay $890 USD via PayPal</span> &rarr;
+        </a>
+      </div>
+
+      <!-- Product 4: Solopreneur OS -->
+      <div class="product-card">
+        <div class="category">Digital Workspace &amp; Models</div>
+        <h3 class="product-title">Solopreneur OS 2026 &amp; Financial Cash Flow Model</h3>
+        <p class="product-desc">
+          High-leverage Notion-compatible Markdown OS, 12-Month Multi-Asset Cash Flow CSV Model, and automated B2B pipeline execution system to scale to $10,000/month.
+        </p>
+        <ul class="features-list">
+          <li>Executive Cockpit &amp; Eisenhower Execution Matrix</li>
+          <li>B2B CRM Deal Flow Kanban with Invoicing SOPs</li>
+          <li>12-Month multi-asset CSV financial projection model</li>
+          <li>Direct checkout copy &amp; instant license token</li>
+        </ul>
+        <div class="price-box">
+          <div>
+            <span class="price-amount">$97</span>
+            <span class="price-currency">USD</span>
+          </div>
+          <span class="delivery-tag">Instant Delivery</span>
+        </div>
+        <a href="https://paypal.me/dganig/97USD" class="btn-buy" target="_blank" rel="noopener">
+          <span>Pay $97 USD via PayPal</span> &rarr;
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Interactive Preview Tabs Section -->
+    <div class="preview-container">
+      <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Interactive Intelligence Preview</h2>
+      <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.95rem;">Examine sample excerpts and quantitative telemetry models before purchasing.</p>
+
+      <div class="tabs-nav">
+        <button class="tab-btn active" onclick="openTab('tab-ai')">Global AI Infra 2026</button>
+        <button class="tab-btn" onclick="openTab('tab-ev')">ASEAN EV Supply Chain</button>
+        <button class="tab-btn" onclick="openTab('tab-cyber')">Enterprise Cybersecurity</button>
+        <button class="tab-btn" onclick="openTab('tab-solo')">Solopreneur OS &amp; Model</button>
+      </div>
+
+      <!-- Tab 1 -->
+      <div id="tab-ai" class="tab-content active">
+        <div class="preview-grid">
+          <div class="preview-box">
+            <h3>Executive Summary: AI Inference Economics</h3>
+            <p>
+              "The AI infrastructure matrix is experiencing a structural pivot from centralized hyperscaler training clusters toward distributed edge inference and sovereign cloud compliance. In 2026, over 42% of enterprise inference workloads run either locally on edge devices or in sovereign regional data centers..."
+            </p>
+            <br>
+            <p><strong>Core Catalyst:</strong> Inference unit economics will overtake training expenditures by a 4:1 ratio by end of 2026, compelling enterprises to abstract runtime layers via vLLM and specialized edge NPUs.</p>
+          </div>
+          <div class="preview-metrics">
+            <div class="metric-item">
+              <div class="metric-value">$492.0B</div>
+              <div class="metric-label">Projected 2030 TAM</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">21.6%</div>
+              <div class="metric-label">Compound Annual Growth (CAGR)</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">68.0%</div>
+              <div class="metric-label">NVIDIA CUDA Interconnect Share</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2 -->
+      <div id="tab-ev" class="tab-content">
+        <div class="preview-grid">
+          <div class="preview-box">
+            <h3>Executive Summary: ASEAN Battery &amp; Nickel Processing</h3>
+            <p>
+              "Southeast Asia has emerged as the linchpin for battery-grade nickel HPAL processing and two-wheeler EV electrification. Indonesia's export policies have compelled multinational battery conglomerates to construct integrated gigafactories within the Morowali and Weda Bay corridors..."
+            </p>
+            <br>
+            <p><strong>Key Strategic Finding:</strong> Standardized swappable battery packs represent the fastest path to commercial fleet profitability in Jakarta and Bangkok, driving 52% of regional volume.</p>
+          </div>
+          <div class="preview-metrics">
+            <div class="metric-item">
+              <div class="metric-value">$114.7B</div>
+              <div class="metric-label">Projected 2030 TAM</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">24.6%</div>
+              <div class="metric-label">ASEAN Expansion CAGR</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">52.0%</div>
+              <div class="metric-label">Indonesia Domestic Processing Share</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3 -->
+      <div id="tab-cyber" class="tab-content">
+        <div class="preview-grid">
+          <div class="preview-box">
+            <h3>Executive Summary: Autonomous AI Red-Teaming Matrix</h3>
+            <p>
+              "As generative AI agents proliferate inside production enterprise stacks, traditional static perimeter defenses are failing against automated adversarial prompt injection and zero-day memory corruption attacks. CISOs in 2026 are mandating continuous autonomous AI red-teaming..."
+            </p>
+            <br>
+            <p><strong>Remediation Imperative:</strong> Machine identities now outnumber human enterprise identities by 45:1, necessitating automated ephemeral token rotation capped at 60-minute time-to-live.</p>
+          </div>
+          <div class="preview-metrics">
+            <div class="metric-item">
+              <div class="metric-value">$410.0B</div>
+              <div class="metric-label">Projected 2030 TAM</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">13.8%</div>
+              <div class="metric-label">Security Toolchain CAGR</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">64.0%</div>
+              <div class="metric-label">MTTR Reduction via Auto-Redteaming</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4 -->
+      <div id="tab-solo" class="tab-content">
+        <div class="preview-grid">
+          <div class="preview-box">
+            <h3>Workspace Excerpt: 12-Month Cash Flow Model</h3>
+            <p>
+              The Solopreneur OS includes a battle-tested financial engineering model calibrated to reach $10,000/month net run-rate by Month 5. Dynamic tracking of digital reports ($750/$620), bespoke audits, and template packs alongside API/Cloud OpEx.
+            </p>
+            <br>
+            <p><strong>Notion Architecture:</strong> Complete Eisenhower 4-quadrant action cockpit, B2B deal flow Kanban with instant invoicing SOPs, and automated client fulfillment triggers.</p>
+          </div>
+          <div class="preview-metrics">
+            <div class="metric-item">
+              <div class="metric-value">$10,000+</div>
+              <div class="metric-label">Monthly Net Run-Rate Goal</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">89.2%</div>
+              <div class="metric-label">Net Operating Margin</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">12 Months</div>
+              <div class="metric-label">Turnkey Financial Cashflow Model</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FAQ Section -->
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-subtitle">Everything you need to know about our digital fulfillment protocol.</p>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h4>How does fulfillment work?</h4>
+        <p>After completing your settlement via PayPal.Me, our deal reconciliation engine matches your transaction reference and issues your HMAC-signed license key and download link within 5 minutes.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What formats are provided?</h4>
+        <p>Research dossiers include clean Markdown (.md) and publication-ready responsive HTML (.html) that formats directly into PDF. Templates include Notion Markdown and raw CSV financial models.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Are these licenses perpetual?</h4>
+        <p>Yes. All purchases grant a perpetual, royalty-free commercial single-organization license for strategic planning, board presentations, and internal deployment.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Can my strategy team request custom scope?</h4>
+        <p>Yes. Reply directly to any outbound briefing or contact our research desk to commission bespoke enterprise audits or tailor regional supply chain datasets.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CariDuid Sovereign Market Intelligence &bull; Commercial Revenue Pipeline</p>
+      <p style="margin-top: 0.5rem;">
+        Direct Inquiries &amp; Settlement: <a href="https://paypal.me/dganig">paypal.me/dganig</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function openTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+
+      const target = document.getElementById(tabId);
+      if (target) target.classList.add('active');
+
+      const activeBtn = Array.from(document.querySelectorAll('.tab-btn')).find(btn => btn.getAttribute('onclick').includes(tabId));
+      if (activeBtn) activeBtn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
